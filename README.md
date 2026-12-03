@@ -2,6 +2,10 @@
 
 # Laravel Rust Image Cache
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-image-cache?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-image-cache/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-image-cache/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-image-cache/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-image-cache?style=flat-square)](LICENSE.md)
+
 Re-serve a third-party image (an `og:image`, a README image, an avatar) from your own [Laravel for Rust](https://laravel.com/rust) origin without the usual traps:
 
 - **SSRF-safe fetch.** It goes through [laravel-rust-ssrf-guard](https://github.com/jeffersongoncalves/laravel-rust-ssrf-guard): public IPs only, DNS pinned for each hop, every redirect checked again, and the size capped while the body streams.
