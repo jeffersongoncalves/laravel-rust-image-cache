@@ -1,6 +1,6 @@
 [package]
 name = "laravel-rust-image-cache"
-version = "0.1.0"
+version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
 description = "SSRF-safe fetch-and-persist cache for remote images on a Laravel for Rust disk: content-addressed blobs, negative cache, prune"
@@ -10,7 +10,7 @@ keywords = ["laravel", "image", "cache", "ssrf"]
 
 [dependencies]
 httpdate = "1"
-laravel-rust = { version = "0.1.4", default-features = false }
+laravel-rust = { version = "0.2.0", default-features = false }
 laravel-rust-ssrf-guard = { git = "https://github.com/jeffersongoncalves/laravel-rust-ssrf-guard" }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
