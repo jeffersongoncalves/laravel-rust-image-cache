@@ -21,7 +21,7 @@ Rust port of [jeffersongoncalves/laravel-image-cache](https://github.com/jeffers
 
 ```toml
 [dependencies]
-laravel-rust-image-cache = { git = "https://github.com/jeffersongoncalves/laravel-rust-image-cache" }
+laravel-rust-image-cache = "0.2"
 ```
 
 ```rust
