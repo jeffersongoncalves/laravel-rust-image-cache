@@ -1262,6 +1262,32 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "3bd1574e617a9a6c1f8f8181bd7e841e1f20e4277607ef28945765188d6284d4"
 
 [[package]]
+name = "jeffersongoncalves-laravel-rust-image-cache"
+version = "0.2.0"
+dependencies = [
+ "hex",
+ "httpdate",
+ "jeffersongoncalves-laravel-rust-ssrf-guard",
+ "laravel-rust",
+ "serde",
+ "serde_json",
+ "sha2",
+ "tokio",
+]
+
+[[package]]
+name = "jeffersongoncalves-laravel-rust-ssrf-guard"
+version = "0.2.0"
+source = "git+https://github.com/jeffersongoncalves/laravel-rust-ssrf-guard#3171556c69ce6c462eb8c2bb1d603dbebfa3373f"
+dependencies = [
+ "bytes",
+ "laravel-rust",
+ "reqwest",
+ "tokio",
+ "url",
+]
+
+[[package]]
 name = "jiff"
 version = "0.2.46"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1769,20 +1795,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "laravel-rust-image-cache"
-version = "0.2.0"
-dependencies = [
- "hex",
- "httpdate",
- "laravel-rust",
- "laravel-rust-ssrf-guard",
- "serde",
- "serde_json",
- "sha2",
- "tokio",
-]
-
-[[package]]
 name = "laravel-rust-macro-support"
 version = "0.2.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1915,18 +1927,6 @@ dependencies = [
  "shlex",
  "tokio",
  "tracing",
-]
-
-[[package]]
-name = "laravel-rust-ssrf-guard"
-version = "0.2.0"
-source = "git+https://github.com/jeffersongoncalves/laravel-rust-ssrf-guard#9157777c796135b74250f36992e2e8b0ee870caf"
-dependencies = [
- "bytes",
- "laravel-rust",
- "reqwest",
- "tokio",
- "url",
 ]
 
 [[package]]
