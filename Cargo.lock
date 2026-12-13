@@ -1278,7 +1278,7 @@ dependencies = [
 [[package]]
 name = "jeffersongoncalves-laravel-rust-ssrf-guard"
 version = "0.2.0"
-source = "git+https://github.com/jeffersongoncalves/laravel-rust-ssrf-guard#3171556c69ce6c462eb8c2bb1d603dbebfa3373f"
+source = "git+https://github.com/jeffersongoncalves/laravel-rust-ssrf-guard#47337237162096272e2fc94b0880d6075a7064b3"
 dependencies = [
  "bytes",
  "laravel-rust",
@@ -2730,9 +2730,9 @@ dependencies = [
 
 [[package]]
 name = "sha2"
-version = "0.11.1"
+version = "0.11.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "47d7069beb7d6ac7b9acd1039986e73443f24234f41074da099d6f994ac9ad19"
+checksum = "820083d430c52864bf834423fc988cbcf61685d6f9d22a765a64e3f6cfe3521c"
 dependencies = [
  "cfg-if",
  "cpufeatures",
